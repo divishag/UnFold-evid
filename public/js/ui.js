@@ -43,11 +43,15 @@ export function renderMindMapEditor(caseData, mindMapState, interactionHandlers)
             <div class="flex flex-col bg-gray-800 rounded-xl shadow-2xl p-4 overflow-hidden">
                 <h2 class="text-2xl font-bold mb-4 text-yellow-300">Evidence Drawer</h2>
                 <p class="text-gray-400 text-sm mb-3 border-b border-gray-700 pb-2">Drag a card onto the timeline.</p>
-                <div class="bg-blue-900 p-2 rounded mb-3 text-xs text-blue-200">
-                    <div class="font-semibold mb-1">💡 Tips:</div>
-                    <div>• Cards auto-snap to nearest year</div>
-                    <div>• Double-click nodes to move them</div>
-                    <div>• Click two nodes to link them</div>
+                <div class="bg-gray-800 p-3 rounded mb-3 text-xs shadow-lg">
+                    <div class="text-yellow-300 text-sm font-semibold mb-2">📋 How to Use Timeline:</div>
+                    <div class="text-gray-300 text-xs space-y-1">
+                        <div>1️⃣ Set start & end years above</div>
+                        <div>2️⃣ Click "Update" to create timeline</div>
+                        <div>3️⃣ Drag evidence cards to timeline</div>
+                        <div>4️⃣ Double-click nodes to move them</div>
+                        <div>5️⃣ Click two nodes to create links</div>
+                    </div>
                 </div>
                 <div id="evidence-list" class="flex flex-col space-y-3 custom-scrollbar overflow-y-auto pr-1"></div>
             </div>
@@ -60,16 +64,6 @@ export function renderMindMapEditor(caseData, mindMapState, interactionHandlers)
                     <label class="text-gray-300">End:</label>
                     <input type="number" id="end-year" value="1990" class="w-16 px-2 py-1 bg-gray-700 text-white rounded border border-gray-600">
                     <button id="update-timeline" class="px-3 py-1 bg-blue-600 text-white rounded hover:bg-blue-500">Update</button>
-                </div>
-            </div>
-            <div class="absolute top-12 right-2 bg-gray-800 p-3 rounded-lg shadow-lg max-w-xs">
-                <div class="text-yellow-300 text-sm font-semibold mb-2">📋 How to Use Timeline:</div>
-                <div class="text-gray-300 text-xs space-y-1">
-                    <div>1️⃣ Set start & end years above</div>
-                    <div>2️⃣ Click "Update" to create timeline</div>
-                    <div>3️⃣ Drag evidence cards to timeline</div>
-                    <div>4️⃣ Double-click nodes to move them</div>
-                    <div>5️⃣ Click two nodes to create links</div>
                 </div>
             </div>
                 <div id="timeline-line" class="absolute left-20 top-0 bottom-0 w-1 bg-blue-500"></div>
